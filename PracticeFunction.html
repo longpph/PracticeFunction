@@ -1,0 +1,95 @@
+<!DOCTYPE HTML>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <title>Practice Function</title>
+</head>
+
+<body>
+    <fieldset>
+        <legend>
+            <h1>Bài toán Practice Function</h1>
+        </legend>
+        <input type="number" id="number" placeholder="Nhập một số...">
+        <button onclick="square()">Tính bình phương</button>
+        <p id="binhPhuong"></p>
+    </fieldset>
+    <fieldset>
+        <legend>
+            <h1>Tính diện tích và chu vi hình tròn</h1>
+        </legend>
+        <input type="number" id="radius" placeholder="Nhập bán kính...">
+        <button onclick="area()">Tính diện tích</button>
+        <button onclick="perimeter()">Tính chu vi</button>
+        <p id="area"></p>
+        <p id="perimeter"></p>
+    </fieldset>
+    <fieldset>
+        <legend>
+            <h1>Tính giai thừa</h1>
+        </legend>
+        <input type="number" id="number1" placeholder="Nhập một số...">
+        <button onclick="factorial()">Tính giai thừa</button>
+        <p id="giaithua"></p>
+    </fieldset>
+    <fieldset>
+        <legend>
+            <h1>kiểm tra ký tự số</h1>
+        </legend>
+        <input type="text" id="checkNumber" placeholder="Nhập ký tự...">
+        <button onclick="checkNumber()">Kiểm tra</button>
+        <p id="check"></p>
+    </fieldset>
+    <fieldset>
+        <legend>
+            <h1>kiểm tra số nguyên nhỏ nhất</h1>
+        </legend>
+        <input type="number" id="minNumber1" placeholder="Nhập số thứ nhất">
+        <input type="number" id="minNumber2" placeholder="Nhập số thứ hai">
+        <input type="number" id="minNumber3" placeholder="Nhập số thứ ba">
+        <button onclick="minNumber()">Kiểm tra</button>
+        <p id="min"></p>
+    </fieldset>
+    <fieldset>
+        <legend>
+            <h1>kiểm tra số nguyên dương</h1>
+        </legend>
+        <input type="number" id="songuyen" placeholder="Nhập vào một số">
+        <button onclick="checkOut()">Kiểm tra</button>
+        <p id="checkk"></p>
+    </fieldset>
+    <fieldset>
+        <legend>
+            <h1>Đổi chỗ 2 số</h1>
+        </legend>
+        <input type="number" id="songuyen1" placeholder="Nhập vào số thứ nhất">
+        <input type="number" id="songuyen2" placeholder="Nhập vào số thứ hai">
+        <button onclick="swapNumbers()">Đổi chỗ</button>
+        <p id="swap"></p>
+    </fieldset>
+    <fieldset>
+        <legend>
+            <h1>Đảo ngược mảng số nguyên</h1>
+        </legend>
+        <label for="arrayInput">Nhập các số nguyên (cách nhau bằng dấu phẩy):</label><br><br>
+        <input type="text" id="arrayInput" placeholder="Ví dụ: 5, 12, 8, 9, 3">
+        <button onclick="reverseArrayManual()">Đảo ngược</button>
+        <p id="swapResult"></p>
+    </fieldset>
+    <fieldset>
+        <legend>
+            <h1>Kiểm tra ký tự trong mảng</h1>
+        </legend>
+        <label for="arrayInput1">Nhập mảng ký tự (cách nhau bằng dấu phẩy):</label><br>
+        <input type="text" id="arrayInput1" placeholder="Ví dụ: a, b, c, a, e"><br><br>
+        <label for="charInput">Nhập 1 ký tự cần tìm:</label><br>
+        <input type="text" id="charInput" maxlength="1" placeholder="Ví dụ: a"><br><br>
+        <button onclick="checkCharacter()">Kiểm tra</button>
+        <p id="searchResult"></p>
+    </fieldset>
+    <script src="PracticeFunction.js">
+    </script>
+</body>
+
+</html>
